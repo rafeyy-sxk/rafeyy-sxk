@@ -1,11 +1,25 @@
-### Abdul Rafey
+<p align="center">
+  <img src="./hero.svg" alt="Abdul Rafey — Agents, Assemble." width="100%" />
+</p>
 
-**Agents, assemble.**  
-AI-Native Agentic Engineer — shipping production systems via multi-agent Claude Code harnesses, MCP servers, and deterministic eval gates.
-
-[GitHub](https://github.com/rafeyy-sxk) · [LinkedIn](https://linkedin.com/in/abdul-rafeyy23) · [Email](mailto:abdulrafeyy23@gmail.com) · [Live Demo](https://demos.oumi-labs.com)
+<p align="center">
+  <a href="https://linkedin.com/in/abdul-rafeyy23">LinkedIn</a> ·
+  <a href="mailto:abdulrafeyy23@gmail.com">Email</a> ·
+  <a href="https://demos.oumi-labs.com">Live Demo</a> ·
+  <a href="https://github.com/rafeyy-sxk?tab=repositories">Repositories</a>
+</p>
 
 ---
+
+### How I Ship
+
+```mermaid
+flowchart LR
+    A[Prompt / Ticket] --> B[Agent Router<br/>1B LoRA SLM]
+    B --> C[Claude Code Harness<br/>155 Agents · 6 MCPs]
+    C --> D[Hermetic Eval Gates<br/>Planted Defects · Entailment]
+    D --> E[Production<br/>Fail-Closed]
+```
 
 ### Verified Benchmarks & Production Impact
 
