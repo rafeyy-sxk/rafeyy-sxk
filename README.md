@@ -60,6 +60,19 @@ AI-Native Agentic Engineer shipping production systems via multi-agent Claude Co
 
 ---
 
+### Pinned Agentic Systems
+
+<p align="center">
+  <a href="https://github.com/rafeyy-sxk/agent-router">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rafeyy-sxk&repo=agent-router&bg_color=0B1017&title_color=F59E0B&icon_color=7DD3FC&text_color=E2E8F0&border_color=233042" alt="agent-router" />
+  </a>
+  <a href="https://github.com/rafeyy-sxk/cite-guard">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rafeyy-sxk&repo=cite-guard&bg_color=0B1017&title_color=F59E0B&icon_color=7DD3FC&text_color=E2E8F0&border_color=233042" alt="cite-guard" />
+  </a>
+</p>
+
+---
+
 ### Statistics
 
 <p align="center">
