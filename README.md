@@ -62,24 +62,15 @@ AI-Native Agentic Engineer shipping production systems via multi-agent Claude Co
 
 ### Pinned Agentic Systems
 
-<p align="center">
-  <a href="https://github.com/rafeyy-sxk/agent-router">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rafeyy-sxk&repo=agent-router&bg_color=0B1017&title_color=F59E0B&icon_color=7DD3FC&text_color=E2E8F0&border_color=233042" alt="agent-router" />
-  </a>
-  <a href="https://github.com/rafeyy-sxk/cite-guard">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rafeyy-sxk&repo=cite-guard&bg_color=0B1017&title_color=F59E0B&icon_color=7DD3FC&text_color=E2E8F0&border_color=233042" alt="cite-guard" />
-  </a>
-</p>
+| Repository | Architecture & Verified Performance |
+| :--- | :--- |
+| **[`agent-router`](https://github.com/rafeyy-sxk/agent-router)** | 1B LoRA SLM (Llama-3.2-1B on Apple M4 MLX) routing plain-English prompts across 155 agents · `93/93 → 4/93` hallucinations · `2.3x` BM25 Top-1 · `330` tests + `12`-mutation adversarial gate (`relic-ai`) |
+| **[`cite-guard`](https://github.com/rafeyy-sxk/cite-guard)** | Citation-enforced Next.js / TypeScript Q&A · exact-offset quote matching + fail-closed entailment · `100` live claims, `0` dropped · `220` hermetic tests with planted-defect gates |
 
 ---
 
 ### Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rafeyy-sxk&show_icons=true&bg_color=0B1017&title_color=F59E0B&icon_color=7DD3FC&text_color=E2E8F0&border_color=233042&hide_border=false" height="165" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=rafeyy-sxk&background=0B1017&border=233042&stroke=233042&ring=F59E0B&fire=F59E0B&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=7DD3FC&sideLabels=7DD3FC&dates=94A3B8" height="165" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rafeyy-sxk&bg_color=0B1017&color=94A3B8&line=7DD3FC&point=F59E0B&area=true&area_color=7DD3FC&hide_border=false&border_color=233042" width="100%" alt="Contribution Graph" />
+  <img src="https://streak-stats.demolab.com?user=rafeyy-sxk&background=0B1017&border=233042&stroke=233042&ring=F59E0B&fire=F59E0B&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=7DD3FC&sideLabels=7DD3FC&dates=94A3B8" alt="GitHub Streak" />
 </p>
