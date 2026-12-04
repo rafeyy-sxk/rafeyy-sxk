@@ -1,36 +1,62 @@
-<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="900" height="220" rx="12" fill="#0B0D10"/>
-  <rect x="0.5" y="0.5" width="899" height="219" rx="11.5" stroke="#1F242D"/>
-  
-  <!-- Subtle grid accent -->
-  <path d="M680 0V220M760 0V220M840 0V220M620 60H900M620 140H900" stroke="#151921" stroke-width="1"/>
-  <circle cx="760" cy="110" r="36" stroke="#FF6B35" stroke-opacity="0.35" stroke-width="1.5"/>
-  <circle cx="760" cy="110" r="6" fill="#FF6B35"/>
-  <circle cx="680" cy="60" r="3" fill="#6E7681"/>
-  <circle cx="840" cy="60" r="3" fill="#6E7681"/>
-  <circle cx="680" cy="140" r="3" fill="#6E7681"/>
-  <circle cx="840" cy="140" r="3" fill="#6E7681"/>
-  <path d="M680 60L760 110L840 60M680 140L760 110L840 140" stroke="#2D333B" stroke-width="1.2"/>
+<svg width="900" height="240" viewBox="0 0 900 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="alpineBg" x1="0" y1="0" x2="900" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D12"/>
+      <stop offset="60%" stop-color="#0F1722"/>
+      <stop offset="100%" stop-color="#142030"/>
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(755 96) rotate(90) scale(110 150)">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#FF6B35" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0F1722" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goggleAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FF6B35"/>
+    </linearGradient>
+    <linearGradient id="peakFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#273649"/>
+      <stop offset="100%" stop-color="#0B1017"/>
+    </linearGradient>
+    <linearGradient id="peakBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A2533"/>
+      <stop offset="100%" stop-color="#090D12"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="240" rx="14" fill="url(#alpineBg)"/>
+  <rect width="900" height="240" rx="14" fill="url(#amberGlow)"/>
+  <rect x="0.5" y="0.5" width="899" height="239" rx="13.5" stroke="#233042"/>
+
+  <!-- Layered 3D Alpine Ridge & Telemetry -->
+  <path d="M520 240 L635 108 L710 164 L785 72 L900 185 L900 240 Z" fill="url(#peakBack)" stroke="#263547" stroke-width="1"/>
+  <path d="M585 240 L680 132 L745 180 L825 98 L900 170 L900 240 Z" fill="url(#peakFront)" stroke="#384D67" stroke-width="1.2"/>
+  <!-- Snow/Ice ridge highlights -->
+  <path d="M635 108 L658 134 M785 72 L815 110 M680 132 L702 156 M825 98 L848 128" stroke="#7DD3FC" stroke-opacity="0.45" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Summit Beacon -->
+  <circle cx="785" cy="72" r="18" stroke="#F59E0B" stroke-opacity="0.3" stroke-width="1"/>
+  <circle cx="785" cy="72" r="4" fill="#F59E0B"/>
 
   <!-- Typography -->
-  <text x="44" y="58" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.5">ABDUL RAFEY</text>
-  <text x="44" y="88" fill="#FF6B35" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" letter-spacing="1.5">AGENTS, ASSEMBLE.</text>
-  <text x="44" y="114" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">AI-Native Agentic Engineer · Multi-Agent Harnesses, MCP &amp; Eval Gates</text>
+  <text x="44" y="64" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.8">ABDUL RAFEY</text>
+  <text x="44" y="94" fill="url(#goggleAccent)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2">AGENTS, ASSEMBLE.</text>
+  <text x="44" y="120" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">AI-Native Agentic Engineer · Multi-Agent Harnesses, MCP &amp; Eval Gates</text>
 
   <!-- 4 Verified Metric Pills -->
-  <rect x="44" y="144" width="128" height="46" rx="6" fill="#12161C" stroke="#21262D"/>
-  <text x="58" y="165" fill="#F0F6FC" font-family="ui-monospace, monospace" font-size="15" font-weight="700">92%</text>
-  <text x="58" y="181" fill="#8B949E" font-family="-apple-system, sans-serif" font-size="10">ROUTING (VS 78%)</text>
+  <rect x="44" y="152" width="124" height="50" rx="8" fill="#0D131C" stroke="#233042"/>
+  <text x="58" y="175" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="16" font-weight="700">92%</text>
+  <text x="58" y="191" fill="#7DD3FC" font-family="-apple-system, sans-serif" font-size="9.5" letter-spacing="0.5">ROUTING (VS 78%)</text>
 
-  <rect x="184" y="144" width="128" height="46" rx="6" fill="#12161C" stroke="#21262D"/>
-  <text x="198" y="165" fill="#F0F6FC" font-family="ui-monospace, monospace" font-size="15" font-weight="700">1,800+</text>
-  <text x="198" y="181" fill="#8B949E" font-family="-apple-system, sans-serif" font-size="10">LIVE CRM ACCOUNTS</text>
+  <rect x="180" y="152" width="124" height="50" rx="8" fill="#0D131C" stroke="#233042"/>
+  <text x="194" y="175" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="16" font-weight="700">1,800+</text>
+  <text x="194" y="191" fill="#7DD3FC" font-family="-apple-system, sans-serif" font-size="9.5" letter-spacing="0.5">LIVE CRM ACCOUNTS</text>
 
-  <rect x="324" y="144" width="128" height="46" rx="6" fill="#12161C" stroke="#21262D"/>
-  <text x="338" y="165" fill="#F0F6FC" font-family="ui-monospace, monospace" font-size="15" font-weight="700">50ms</text>
-  <text x="338" y="181" fill="#8B949E" font-family="-apple-system, sans-serif" font-size="10">SPEECH INFERENCE</text>
+  <rect x="316" y="152" width="124" height="50" rx="8" fill="#0D131C" stroke="#233042"/>
+  <text x="330" y="175" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="16" font-weight="700">50ms</text>
+  <text x="330" y="191" fill="#7DD3FC" font-family="-apple-system, sans-serif" font-size="9.5" letter-spacing="0.5">SPEECH INFERENCE</text>
 
-  <rect x="464" y="144" width="128" height="46" rx="6" fill="#12161C" stroke="#21262D"/>
-  <text x="478" y="165" fill="#F0F6FC" font-family="ui-monospace, monospace" font-size="15" font-weight="700">0</text>
-  <text x="478" y="181" fill="#8B949E" font-family="-apple-system, sans-serif" font-size="10">DROPPED CLAIMS</text>
+  <rect x="452" y="152" width="124" height="50" rx="8" fill="#0D131C" stroke="#233042"/>
+  <text x="466" y="175" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="16" font-weight="700">0</text>
+  <text x="466" y="191" fill="#F59E0B" font-family="-apple-system, sans-serif" font-size="9.5" letter-spacing="0.5">DROPPED CLAIMS</text>
 </svg>
