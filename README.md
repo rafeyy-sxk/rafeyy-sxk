@@ -19,14 +19,14 @@
 
 ---
 
-### About
+### Agents, Harnesses & Evals
 
 **Agents, assemble.**  
-AI-Native Agentic Engineer shipping production systems via multi-agent Claude Code harnesses, Go MCP servers, and deterministic eval gates.
+Building **agent harnesses, deterministic eval gates, and local/fine-tuned models** that outperform frontier baselines in production.
 
-- **Oumi** — Solely own post-training, eval harness & live demo (`92%` vs `78%` Sonnet 4.6 on 197-claim benchmark)
-- **Orion AI** — Owned AI voice/SMS stack across `1,800+` live US CRM accounts (`465` duplicate billing events eliminated)
-- **MedTalk AI** — Founding AI backend engineer for `50,000+` clinicians (`~150ms → ~50ms` speech latency, `~70%` doc time saved)
+- **Agent Harnesses & CLI:** Daily-use multi-agent Claude Code harness (`155` deduplicated agents, `6` MCP servers including `claimscout` in Go, `33` rule files, `18` lifecycle hooks across isolated git worktrees). Executed a 170-plugin token audit saving `~17.4M` tokens per cycle.
+- **Deterministic Evals:** Authored `relic-ai` (`330` tests, `12`-mutation adversarial gate, `95%` coverage), `agent-arena` (multi-model benchmark suite with per-run token budgets), and `cite-guard` (`220` hermetic tests + planted-defect gates, `100` live claims, `0` dropped).
+- **Local & Fine-Tuned Models:** Fine-tuned `Qwen3-4B-Instruct` (LoRA r=32, α=64; loss `1.84 → 0.36`) to `92%` routing accuracy vs. `78%` Claude Sonnet 4.6 (`2,995` safety checks); fine-tuned `Llama-3.2-1B` locally on **Apple M4 MLX** (`12` min, `22MB` adapter), cutting hallucinations `93/93 → 4/93` (`2.3x` BM25 Top-1).
 
 ---
 
