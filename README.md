@@ -15,10 +15,10 @@
 
 ```mermaid
 flowchart LR
-    A[Prompt / Ticket] --> B[Agent Router<br/>1B LoRA SLM]
-    B --> C[Claude Code Harness<br/>155 Agents · 6 MCPs]
-    C --> D[Hermetic Eval Gates<br/>Planted Defects · Entailment]
-    D --> E[Production<br/>Fail-Closed]
+    A["Prompt / Ticket"] --> B["Agent Router (1B LoRA SLM)"]
+    B --> C["Claude Code Harness (155 Agents · 6 MCPs)"]
+    C --> D["Hermetic Eval Gates (Planted Defects · Entailment)"]
+    D --> E["Production (Fail-Closed)"]
 ```
 
 ### Verified Benchmarks & Production Impact
