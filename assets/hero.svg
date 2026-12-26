@@ -83,7 +83,7 @@
   <rect x="200" y="414" width="0" height="2" fill="#FF6B35"><animate attributeName="width" values="0;118" dur="1s" begin="1.25s" fill="freeze"/></rect>
   <text x="376" y="388" class="stat" fill="#E6EDF3">0</text><text x="376" y="405" class="lbl" fill="#6E7681">DROPPED</text>
   <rect x="376" y="414" width="0" height="2" fill="#FF6B35"><animate attributeName="width" values="0;56" dur="1s" begin="1.4s" fill="freeze"/></rect>
-  <text x="492" y="388" class="stat" fill="#E6EDF3">2019</text><text x="492" y="405" class="lbl" fill="#6E7681">SHIPPING SINCE</text>
+  <text x="492" y="388" class="stat" fill="#E6EDF3">2022</text><text x="492" y="405" class="lbl" fill="#6E7681">SHIPPING SINCE</text>
   <rect x="492" y="414" width="0" height="2" fill="#FF6B35"><animate attributeName="width" values="0;108" dur="1s" begin="1.55s" fill="freeze"/></rect>
 </g>
 
